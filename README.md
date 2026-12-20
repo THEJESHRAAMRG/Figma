@@ -1,5 +1,5 @@
 # Ex08 Event Registration Web Application
-## Date:
+## Date: 08.12.26
 
 ## AIM:
 To design, develop and deploy a web application for event registration using Figma UI tool.
@@ -34,10 +34,64 @@ Link frames to show navigation or interactions.
 Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
+```
+Page 1
 
+    <!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="iphone-pro-max" ><img class="logo" src="img/logo-1.png" />
+<div class="group" ></div>
+<div class="text-wrapper" >REGISTER NOW</div>
+<div class="div" >HackNova-2027</div></div>
+</body>
+</html>
+
+Page 2
+
+
+    <!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="iphone-pro-max" ><img class="logo" src="img/logo-1.png" />
+<img class="HACKATHON-PIC" src="img/HACKATHON-PIC-1.png" /></div>
+</body>
+</html>
+
+Page 3
+
+
+    <!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="iphone-pro-max" ><img class="logo" src="img/logo-1.png" />
+<img class="hackathon" src="img/hackathon-registration-confirmed-1.png" /></div>
+</body>
+</html>
+```
 
 ## OUTPUT:
-
+![alt text](<Screenshot (40).png>)
+![alt text](<Screenshot (41).png>)
+![alt text](<Screenshot (42).png>)
 
 ## RESULT:
 The program to design, develop and deploy a web application for event registration using Figma UI tool is completed successfully.
